@@ -31,10 +31,10 @@ const helpLinks = [
 ];
 
 const socialLinks = [
-  { icon: <GitHubIcon />, label: 'GitHub', href: 'https://github.com/hoangsonww' },
-  { icon: <LinkedInIcon />, label: 'LinkedIn', href: 'https://www.linkedin.com/in/hoangsonw/' },
-  { icon: <LanguageIcon />, label: 'Portfolio', href: 'https://sonnguyenhoang.com/' },
-  { icon: <EmailIcon />, label: 'Email', href: 'mailto:hoangson091104@gmail.com' },
+  { icon: <GitHubIcon />, label: 'GitHub', href: 'https://github.com/ankit07vision-stack' },
+  { icon: <LinkedInIcon />, label: 'LinkedIn', href: 'https://www.linkedin.com/in/ankit-kumar-aa585a231/' },
+  { icon: <LanguageIcon />, label: 'Portfolio', href: 'https://funny-cactus-d591c6.netlify.app/' },
+  { icon: <EmailIcon />, label: 'Email', href: 'mailto:ankit07vision.com' },
 ];
 
 const policyLinks = [
